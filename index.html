@@ -4,6 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Koushal Vaswani</title>
+<meta name="description" content="BTech AI and ML student building end-to-end machine learning projects, from data preprocessing and model selection to deployed apps. See my projects, results and resume.">
+<meta name="theme-color" content="#0c0908">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fb923c%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f43f5e%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230c0908%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2260%22%20height%3D%2260%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22url%28%23g%29%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2243%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2228%22%20fill%3D%22url%28%23g%29%22%3EKV%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Koushal Vaswani">
+<meta property="og:title" content="Koushal Vaswani | AI and ML student">
+<meta property="og:description" content="BTech AI and ML student building end-to-end machine learning projects, from data preprocessing and model selection to deployed apps. See my projects, results and resume.">
+<meta property="og:url" content="https://koushalvaswani.github.io/">
+<meta property="og:image" content="https://koushalvaswani.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Koushal Vaswani, machine learning engineer in training">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Koushal Vaswani | AI and ML student">
+<meta name="twitter:description" content="BTech AI and ML student building end-to-end machine learning projects, from data preprocessing and model selection to deployed apps. See my projects, results and resume.">
+<meta name="twitter:image" content="https://koushalvaswani.github.io/og-image.jpg">
+
 <meta name="claude:search" content="Personal portfolio of Koushal Vaswani, a BTech AI and ML student and aspiring machine learning engineer. Lists machine learning projects, internship results, skills and certifications on a single scrolling page with an animated neural network hero and a light and dark theme. Also called a developer portfolio or resume website.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -221,7 +238,7 @@ nav a.active{color:var(--fg);background:var(--accent-soft)}
       </div>
     </div>
     <figure class="plot">
-      <svg id="loss" viewBox="0 0 320 200" role="img" aria-label="Training loss falling over epochs"></svg>
+      <svg id="loss" viewBox="0 0 320 200" role="img" aria-label="Model performance rising over training epochs"></svg>
     </figure>
   </div>
 </div>
@@ -482,7 +499,7 @@ const LINKS = {
   var svg=document.getElementById("loss"), W=320, H=200, L=34, R=10, T=10, B=28;
   var n=40, pts=[], seed=7;
   function rnd(){ seed=(seed*16807)%2147483647; return seed/2147483647; }
-  for(var i=0;i<n;i++){ var x=i/(n-1); var y=0.08+0.92*Math.exp(-4.2*x)+(rnd()-0.5)*0.05*(1-x*0.6); pts.push([L+x*(W-L-R), T+(1-Math.min(1,Math.max(0,y)))*(H-T-B)]); }
+  for(var i=0;i<n;i++){ var x=i/(n-1); var y=0.93-0.87*Math.exp(-4.2*x)+(rnd()-0.5)*0.05*(1-x*0.6); pts.push([L+x*(W-L-R), T+(1-Math.min(1,Math.max(0,y)))*(H-T-B)]); }
   var d=pts.map(function(p,i){return (i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)}).join(" ");
   var s='<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--accent2)"/></linearGradient>'+
         '<linearGradient id="ag" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--accent);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:0"/></linearGradient></defs>';
